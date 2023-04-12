@@ -1,6 +1,10 @@
 # Welcome!
-### This is the Voxel Wiki!
+**This is the Voxel Wiki!**
 
+### Trash.sk / Garbage Script
 
-_The Voxelsystem contains: 1 Scripts_
+Usage: /trash
+Permission: None
+Description:
+A Simple Garbage Script that lets you Trash some Items.
 
